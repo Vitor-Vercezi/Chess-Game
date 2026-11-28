@@ -21,8 +21,13 @@ A fully functional Chess System developed in **C#** and **.NET 10.0**. This proj
 1. Make sure you have the **.NET 10 SDK** installed.
 2. Clone the repository:
    ```bash
-   git clone https://github.com/HayziVV/Chess-Game.git
-3. Run the application
+   git clone https://github.com/Vitor-Vercezi/Chess-Game.git
+   cd Chess-Game/ChessGame/ChessGame
+   ```
+3. Run the application:
+   ```bash
+   dotnet run
+   ```
 
 📝 Notation
 
